@@ -1,0 +1,55 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Acidmanic.Mathematics.Extensions.MathNet</AssemblyName>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+    <PackageReference Include="Acidmanic.Mathematics" Version="1.0.0-b02" />
+  </ItemGroup>
+
+  
+  
+  <PropertyGroup>
+    <!-- NuGet -->
+    <Id>Acidmanic.Mathematics.Extensions.MathNet</Id>
+    <PackageId>Acidmanic.Mathematics.Extensions.MathNet</PackageId>
+    <Version>1.0.0-b01</Version>
+    <Authors>Mani Moayedi</Authors>
+    <Company>Acidmanic</Company>
+    <PackageIcon>Graphics/icon.png</PackageIcon>
+    <Description>MathNet Integration Helpers For Acidmanic.Mathematics</Description>
+    <Summary>MathNet Integration Helpers For Acidmanic.Mathematics</Summary>
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <RepositoryUrl>https://github.com/Acidmanic/AcidmanicMathematics</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/Acidmanic/AcidmanicMathematics</PackageProjectUrl>
+    <Title>Linear Algebra, Matrices Calculations</Title>
+    <PackageReadmeFile>Readme.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Graphics/icon.png">
+      <Pack>true</Pack>
+      <PackagePath>Graphics/icon.png</PackagePath>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="LICENSE.txt">
+      <Pack>true</Pack>
+      <PackagePath>LICENSE.txt</PackagePath>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <Content Include="Readme.md">
+      <Pack>true</Pack>
+      <Link>Readme.md</Link>
+      <PackagePath>/</PackagePath>
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  
+  
+</Project>
